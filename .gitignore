@@ -13,3 +13,4 @@ restored.bin
 Microsoft/Windows/PowerShell/ModuleAnalysisCache
 *.docx
 *.odt
+.conda/
